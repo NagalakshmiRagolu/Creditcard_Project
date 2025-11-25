@@ -1,0 +1,12 @@
+2025-09-19 09:14:43,159 - INFO - Total columns : 7 -> without variance 0.1 : 5 -> with Variance 0.1 : 2
+2025-09-19 09:14:43,161 - INFO - Variance 0.1 : names : Index(['RevolvingUtilizationOfUnsecuredLines_log_trim', 'age_log_trim'], dtype='object')
+2025-09-19 09:14:43,174 - INFO - Train Column Names : Index(['DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,176 - INFO - Test Column Names : Index(['DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')

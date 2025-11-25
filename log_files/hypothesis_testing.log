@@ -1,0 +1,16 @@
+2025-09-19 09:14:43,189 - INFO - Dependent variable Unique labels are : ['Good' 'Bad'] :
+2025-09-19 09:14:43,244 - INFO - Hypothesis Testing : [[-2.38488035e-03  4.08725044e-01]
+ [ 5.24499742e-02  7.22896022e-74]
+ [ 2.93657928e-02  2.57198776e-24]
+ [ 4.52218350e-02  2.30820998e-55]
+ [-4.42595760e-02  4.17522965e-53]]
+2025-09-19 09:14:43,253 - INFO - Train Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,254 - INFO - Test Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')

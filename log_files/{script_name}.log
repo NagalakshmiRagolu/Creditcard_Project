@@ -1,0 +1,230 @@
+2025-11-16 18:04:05,686 - INFO - Dependent variable Unique labels are : ['Good' 'Bad'] :
+2025-11-16 18:04:05,786 - INFO - Hypothesis Testing : [[-2.38488035e-03  4.08725044e-01]
+ [ 5.24499742e-02  7.22896022e-74]
+ [ 2.93657928e-02  2.57198776e-24]
+ [ 4.52218350e-02  2.30820998e-55]
+ [-4.42595760e-02  4.17522965e-53]]
+2025-11-16 18:04:05,799 - INFO - Train Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,799 - INFO - Test Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+Ratio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+og',
+       'NumberOfTime30-59DaysPastDueNotWorse_log', 'DebtRatio_log',
+       'NumberOfOpenCreditLinesAndLoans_log', 'NumberOfTimes90DaysLate_log',
+       'NumberRealEstateLoansOrLines_log',
+       'NumberOfTime60-89DaysPastDueNotWorse_log',
+       'MonthlyIncome_replaced_log', 'NumberOfDependents_replaced_log',
+       'NPA Status_log_trim', 'RevolvingUtilizationOfUnsecuredLines_log_trim',
+       'age_log_trim', 'NumberOfTime30-59DaysPastDueNotWorse_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberOfTimes90DaysLate_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+                       0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2025-11-16 18:04:05,086 - INFO - Numerical Column Names: Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='object')
+2025-11-16 18:04:05,096 - INFO - Categorical Column Names: Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2025-11-16 18:04:05,533 - INFO - Train Data Features : Index(['NPA Status_log_trim', 'RevolvingUtilizationOfUnsecuredLines_log_trim',
+       'age_log_trim', 'NumberOfTime30-59DaysPastDueNotWorse_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberOfTimes90DaysLate_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,533 - INFO - Test Data Features : Index(['NPA Status_log_trim', 'RevolvingUtilizationOfUnsecuredLines_log_trim',
+       'age_log_trim', 'NumberOfTime30-59DaysPastDueNotWorse_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberOfTimes90DaysLate_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,609 - INFO - Train Column Names : Index(['RevolvingUtilizationOfUnsecuredLines_log_trim', 'age_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,609 - INFO - Test Column Names : Index(['RevolvingUtilizationOfUnsecuredLines_log_trim', 'age_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,668 - INFO - Train Column Names : Index(['DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,668 - INFO - Test Column Names : Index(['DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,803 - INFO - Train Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,803 - INFO - Test Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-11-16 18:04:05,803 - INFO - Categorical column Names
+2025-11-16 18:04:05,803 - INFO - Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2025-11-16 18:04:05,805 - INFO - Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2025-11-16 18:04:05,835 - INFO - [array(['Female', 'Male'], dtype=object), array(['Central', 'East', 'North', 'South', 'West'], dtype=object)]
+2025-11-16 18:04:05,836 - INFO - ['Gender_Male' 'Region_East' 'Region_North' 'Region_South' 'Region_West']
+2025-11-16 18:04:06,246 - INFO - [array(['Ownhouse', 'Rented'], dtype=object), array(['Non-officer', 'Officer1', 'Officer2', 'Officer3', 'Self_Emp'],
+      dtype=object), array(['Graduate', 'Matric', 'PhD', 'Post-Grad', 'Professional'],
+      dtype=object)]
+2025-11-16 18:04:06,249 - INFO -  column_names: ['Rented_OwnHouse' 'Occupation' 'Education']
+2025-11-16 18:04:06,823 - INFO - Gender_Male            0
+Region_East            0
+Region_North           0
+Region_South           0
+Region_West            0
+Rented_OwnHouse_con    0
+Occupation_con         0
+Education_con          0
+dtype: int64
+2025-11-16 18:04:06,834 - INFO - Gender_Male            0
+Region_East            0
+Region_North           0
+Region_South           0
+Region_West            0
+Rented_OwnHouse_con    0
+Occupation_con         0
+Education_con          0
+dtype: int64
+2025-11-16 18:04:06,924 - INFO -         Gender_Male  Region_East  Region_North  Region_South  Region_West  Rented_OwnHouse_con  Occupation_con  Education_con
+34477           1.0          0.0           0.0           0.0          0.0                  1.0             1.0            4.0
+77829           1.0          1.0           0.0           0.0          0.0                  1.0             0.0            4.0
+113522          1.0          0.0           0.0           0.0          0.0                  1.0             2.0            4.0
+11175           1.0          0.0           1.0           0.0          0.0                  0.0             4.0            3.0
+52345           1.0          0.0           0.0           0.0          1.0                  0.0             0.0            4.0
+64404           1.0          0.0           0.0           1.0          0.0                  0.0             4.0            1.0
+85405           1.0          0.0           0.0           0.0          1.0                  1.0             0.0            0.0
+6794            0.0          0.0           1.0           0.0          0.0                  0.0             3.0            3.0
+66447           1.0          0.0           0.0           0.0          0.0                  1.0             3.0            4.0
+51483           0.0          1.0           0.0           0.0          0.0                  1.0             1.0            3.0
+2025-11-16 18:04:06,964 - INFO -        Gender_Male  Region_East  Region_North  Region_South  Region_West  Rented_OwnHouse_con  Occupation_con  Education_con
+4182           1.0          0.0           1.0           0.0          0.0                  0.0             4.0            0.0
+3148           0.0          0.0           1.0           0.0          0.0                  0.0             4.0            3.0
+16427          1.0          0.0           0.0           0.0          1.0                  0.0             4.0            4.0
+11922          1.0          0.0           0.0           0.0          1.0                  0.0             4.0            3.0
+11682          1.0          0.0           0.0           0.0          0.0                  1.0             2.0            4.0
+5831           0.0          0.0           1.0           0.0          0.0                  0.0             4.0            1.0
+20327          1.0          0.0           1.0           0.0          0.0                  0.0             1.0            3.0
+7488           1.0          0.0           0.0           0.0          0.0                  0.0             0.0            0.0
+9078           0.0          0.0           0.0           1.0          0.0                  0.0             4.0            1.0
+15259          1.0          0.0           1.0           0.0          0.0                  0.0             3.0            3.0
+2025-11-16 18:04:06,988 - INFO - y_train_data : ['Good' 'Bad']
+2025-11-16 18:04:07,028 - INFO - y_train_data : 0
+2025-11-16 18:04:07,038 - INFO - y_test_data : ['Good' 'Bad']
+2025-11-16 18:04:07,045 - INFO - y_test_data : 0
+2025-11-16 18:04:07,052 - INFO - 104025    Good
+5415      Good
+75612     Good
+138169    Good
+87184     Good
+108083    Good
+138046     Bad
+17518     Good
+93438     Good
+149607    Good
+Name: Good_Bad, dtype: object
+2025-11-16 18:04:07,148 - INFO - detailed : ['Bad' 'Good'] 
+2025-11-16 18:04:07,148 - INFO - [1 1 1 1 1 1 0 1 1 1]
+2025-11-16 18:04:07,152 - INFO - y_train_data : (120000,)
+2025-11-16 18:04:07,152 - INFO - y_test_data : (30000,)
+2025-11-16 18:04:07,183 - INFO - Training_data shape : (120000, 12) -> Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_con',
+       'Occupation_con', 'Education_con'],
+      dtype='object')
+2025-11-16 18:04:07,183 - INFO - Testing_data shape : (30000, 12) -> Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_con',
+       'Occupation_con', 'Education_con'],
+      dtype='object')
+2025-11-16 18:04:07,183 - INFO - ----------------Before Balancing------------------------
+2025-11-16 18:04:07,213 - INFO - Total row for Good category in training data 120000 was : 111930
+2025-11-16 18:04:07,245 - INFO - Total row for Bad category in training data 120000 was : 8070
+2025-11-16 18:04:07,245 - INFO - ---------------After Balancing-------------------------
+2025-11-16 18:04:08,266 - INFO - Total row for Good category in training data 223860 was : 111930
+2025-11-16 18:04:08,316 - INFO - Total row for Bad category in training data 223860 was : 111930
+2025-11-16 18:04:08,326 - INFO - ---------Before scaling-------
+2025-11-16 18:04:08,366 - INFO -    NumberOfOpenCreditLinesAndLoans_log_trim  NumberRealEstateLoansOrLines_log_trim  MonthlyIncome_replaced_log_trim  ...  Rented_OwnHouse_con  Occupation_con  Education_con
+0                                  1.609438                               0.000000                         7.824446  ...                  0.0             4.0            0.0
+1                                  2.484907                               0.693147                         7.514255  ...                  0.0             4.0            1.0
+2                                  1.945910                               0.000000                         8.556606  ...                  1.0             0.0            4.0
+3                                  1.098612                               0.000000                         9.105091  ...                  0.0             0.0            4.0
+
+[4 rows x 12 columns]
+2025-11-16 18:04:08,531 - INFO - ----------After scaling--------
+2025-11-16 18:04:08,534 - INFO - [[-0.73404997 -1.06974441 -0.98650971 ... -0.87049908  0.9863935
+  -1.37968385]
+ [ 0.72891833  0.29150188 -1.45081204 ... -0.87049908  0.9863935
+  -0.75101789]
+ [-0.17178179 -1.06974441  0.10940672 ...  1.15288871 -1.35828811
+   1.13497999]
+ ...
+ [-2.16682286 -1.06974441  0.35844844 ... -0.87049908  0.9863935
+  -0.75101789]
+ [-2.16682286 -1.06974441 -1.41964686 ... -0.87049908  0.9863935
+  -0.75101789]
+ [ 1.31797448  2.97252034  1.7387953  ...  1.15288871  0.9863935
+   0.50631403]]
+2025-11-16 18:04:08,535 - INFO - ============Finalied Model Logistic Regression===============
+2025-11-16 18:04:09,000 - INFO - Model Test Accuracy : 0.9202666666666667
+2025-11-16 18:04:09,008 - INFO - Confusion Matrix : [[   14  1942]
+ [  450 27594]]
+2025-11-16 18:04:09,051 - INFO - Classification Report :               precision    recall  f1-score   support
+
+           0       0.03      0.01      0.01      1956
+           1       0.93      0.98      0.96     28044
+
+    accuracy                           0.92     30000
+   macro avg       0.48      0.50      0.49     30000
+weighted avg       0.88      0.92      0.90     30000
+
+2025-11-16 18:04:09,053 - INFO - =====Model Saving======

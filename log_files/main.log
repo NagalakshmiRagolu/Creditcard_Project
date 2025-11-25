@@ -1,0 +1,238 @@
+2025-09-19 09:14:40,941 - INFO - Data Loaded Successfull : (150002, 18)
+2025-09-19 09:14:41,106 - INFO - Missing Value in the data : NPA Status                                  0
+RevolvingUtilizationOfUnsecuredLines        0
+age                                         0
+Gender                                      0
+Region                                      0
+MonthlyIncome                           29731
+Rented_OwnHouse                             0
+Occupation                                  0
+Education                                   0
+NumberOfTime30-59DaysPastDueNotWorse        0
+DebtRatio                                   0
+NumberOfOpenCreditLinesAndLoans             0
+NumberOfTimes90DaysLate                     0
+NumberRealEstateLoansOrLines                0
+NumberOfTime60-89DaysPastDueNotWorse        0
+NumberOfDependents                       3924
+Good_Bad                                    0
+dtype: int64
+2025-09-19 09:14:41,812 - INFO - NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2025-09-19 09:14:41,843 - INFO - NPA Status                              0
+RevolvingUtilizationOfUnsecuredLines    0
+age                                     0
+Gender                                  0
+Region                                  0
+Rented_OwnHouse                         0
+Occupation                              0
+Education                               0
+NumberOfTime30-59DaysPastDueNotWorse    0
+DebtRatio                               0
+NumberOfOpenCreditLinesAndLoans         0
+NumberOfTimes90DaysLate                 0
+NumberRealEstateLoansOrLines            0
+NumberOfTime60-89DaysPastDueNotWorse    0
+MonthlyIncome_replaced                  0
+NumberOfDependents_replaced             0
+dtype: int64
+2025-09-19 09:14:42,121 - INFO - Numerical Column Names: Index(['NPA Status', 'RevolvingUtilizationOfUnsecuredLines', 'age',
+       'NumberOfTime30-59DaysPastDueNotWorse', 'DebtRatio',
+       'NumberOfOpenCreditLinesAndLoans', 'NumberOfTimes90DaysLate',
+       'NumberRealEstateLoansOrLines', 'NumberOfTime60-89DaysPastDueNotWorse',
+       'MonthlyIncome_replaced', 'NumberOfDependents_replaced'],
+      dtype='object')
+2025-09-19 09:14:42,122 - INFO - Categorical Column Names: Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2025-09-19 09:14:42,969 - INFO - Train Data Features : Index(['NPA Status_log_trim', 'RevolvingUtilizationOfUnsecuredLines_log_trim',
+       'age_log_trim', 'NumberOfTime30-59DaysPastDueNotWorse_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberOfTimes90DaysLate_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:42,970 - INFO - Test Data Features : Index(['NPA Status_log_trim', 'RevolvingUtilizationOfUnsecuredLines_log_trim',
+       'age_log_trim', 'NumberOfTime30-59DaysPastDueNotWorse_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberOfTimes90DaysLate_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'NumberOfTime60-89DaysPastDueNotWorse_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,092 - INFO - Train Column Names : Index(['RevolvingUtilizationOfUnsecuredLines_log_trim', 'age_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,098 - INFO - Test Column Names : Index(['RevolvingUtilizationOfUnsecuredLines_log_trim', 'age_log_trim',
+       'DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,177 - INFO - Train Column Names : Index(['DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,178 - INFO - Test Column Names : Index(['DebtRatio_log_trim', 'NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,256 - INFO - Train Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,257 - INFO - Test Column Names : Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim'],
+      dtype='object')
+2025-09-19 09:14:43,257 - INFO - Categorical column Names
+2025-09-19 09:14:43,257 - INFO - Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2025-09-19 09:14:43,257 - INFO - Index(['Gender', 'Region', 'Rented_OwnHouse', 'Occupation', 'Education'], dtype='object')
+2025-09-19 09:14:43,277 - INFO - [array(['Female', 'Male'], dtype=object), array(['Central', 'East', 'North', 'South', 'West'], dtype=object)]
+2025-09-19 09:14:43,278 - INFO - ['Gender_Male' 'Region_East' 'Region_North' 'Region_South' 'Region_West']
+2025-09-19 09:14:44,975 - INFO - [array(['Ownhouse', 'Rented'], dtype=object), array(['Non-officer', 'Officer1', 'Officer2', 'Officer3', 'Self_Emp'],
+      dtype=object), array(['Graduate', 'Matric', 'PhD', 'Post-Grad', 'Professional'],
+      dtype=object)]
+2025-09-19 09:14:44,976 - INFO -  column_names: ['Rented_OwnHouse' 'Occupation' 'Education']
+2025-09-19 09:14:45,588 - INFO - Gender_Male            0
+Region_East            0
+Region_North           0
+Region_South           0
+Region_West            0
+Rented_OwnHouse_con    0
+Occupation_con         0
+Education_con          0
+dtype: int64
+2025-09-19 09:14:45,595 - INFO - Gender_Male            0
+Region_East            0
+Region_North           0
+Region_South           0
+Region_West            0
+Rented_OwnHouse_con    0
+Occupation_con         0
+Education_con          0
+dtype: int64
+2025-09-19 09:14:45,645 - INFO -         Gender_Male  Region_East  Region_North  ...  Rented_OwnHouse_con  Occupation_con  Education_con
+45994           1.0          0.0           0.0  ...                  1.0             0.0            4.0
+84803           0.0          0.0           0.0  ...                  1.0             1.0            3.0
+62212           1.0          0.0           0.0  ...                  0.0             0.0            4.0
+32967           1.0          0.0           0.0  ...                  0.0             4.0            1.0
+95821           1.0          0.0           0.0  ...                  0.0             4.0            2.0
+54291           0.0          0.0           0.0  ...                  1.0             2.0            4.0
+65056           0.0          1.0           0.0  ...                  1.0             1.0            3.0
+23705           0.0          0.0           0.0  ...                  0.0             0.0            4.0
+101641          1.0          0.0           0.0  ...                  0.0             0.0            4.0
+47608           1.0          0.0           0.0  ...                  0.0             0.0            4.0
+
+[10 rows x 8 columns]
+2025-09-19 09:14:45,678 - INFO -        Gender_Male  Region_East  Region_North  ...  Rented_OwnHouse_con  Occupation_con  Education_con
+29058          1.0          0.0           0.0  ...                  0.0             4.0            0.0
+10079          1.0          0.0           0.0  ...                  1.0             2.0            4.0
+29530          1.0          0.0           1.0  ...                  0.0             3.0            3.0
+2271           1.0          0.0           0.0  ...                  0.0             0.0            4.0
+16674          1.0          0.0           1.0  ...                  0.0             4.0            0.0
+1228           0.0          1.0           0.0  ...                  1.0             1.0            3.0
+19154          1.0          0.0           0.0  ...                  1.0             0.0            4.0
+22363          1.0          0.0           0.0  ...                  0.0             0.0            4.0
+9220           1.0          0.0           0.0  ...                  0.0             4.0            1.0
+24639          0.0          0.0           0.0  ...                  0.0             4.0            0.0
+
+[10 rows x 8 columns]
+2025-09-19 09:14:45,689 - INFO - y_train_data : ['Good' 'Bad']
+2025-09-19 09:14:45,700 - INFO - y_train_data : 0
+2025-09-19 09:14:45,702 - INFO - y_test_data : ['Good' 'Bad']
+2025-09-19 09:14:45,705 - INFO - y_test_data : 0
+2025-09-19 09:14:45,706 - INFO - 104025    Good
+5415      Good
+75612     Good
+138169    Good
+87184     Good
+108083    Good
+138046     Bad
+17518     Good
+93438     Good
+149607    Good
+Name: Good_Bad, dtype: object
+2025-09-19 09:14:45,760 - INFO - detailed : ['Bad' 'Good'] 
+2025-09-19 09:14:45,761 - INFO - [1 1 1 1 1 1 0 1 1 1]
+2025-09-19 09:14:45,761 - INFO - y_train_data : (120000,)
+2025-09-19 09:14:45,761 - INFO - y_test_data : (30000,)
+2025-09-19 09:14:45,789 - INFO - Training_data shape : (120000, 12) -> Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_con',
+       'Occupation_con', 'Education_con'],
+      dtype='object')
+2025-09-19 09:14:45,791 - INFO - Testing_data shape : (30000, 12) -> Index(['NumberOfOpenCreditLinesAndLoans_log_trim',
+       'NumberRealEstateLoansOrLines_log_trim',
+       'MonthlyIncome_replaced_log_trim',
+       'NumberOfDependents_replaced_log_trim', 'Gender_Male', 'Region_East',
+       'Region_North', 'Region_South', 'Region_West', 'Rented_OwnHouse_con',
+       'Occupation_con', 'Education_con'],
+      dtype='object')
+2025-09-19 09:14:45,791 - INFO - ----------------Before Balancing------------------------
+2025-09-19 09:14:45,817 - INFO - Total row for Good category in training data 120000 was : 111930
+2025-09-19 09:14:45,834 - INFO - Total row for Bad category in training data 120000 was : 8070
+2025-09-19 09:14:45,834 - INFO - ---------------After Balancing-------------------------
+2025-09-19 09:14:46,785 - INFO - Total row for Good category in training data 223860 was : 111930
+2025-09-19 09:14:46,813 - INFO - Total row for Bad category in training data 223860 was : 111930
+2025-09-19 09:14:46,814 - INFO - ---------Before scaling-------
+2025-09-19 09:14:46,836 - INFO -    NumberOfOpenCreditLinesAndLoans_log_trim  NumberRealEstateLoansOrLines_log_trim  ...  Occupation_con  Education_con
+0                                  1.609438                               0.000000  ...             4.0            0.0
+1                                  2.484907                               0.693147  ...             4.0            1.0
+2                                  1.945910                               0.000000  ...             0.0            4.0
+3                                  1.098612                               0.000000  ...             0.0            4.0
+
+[4 rows x 12 columns]
+2025-09-19 09:14:46,929 - INFO - ----------After scaling--------
+2025-09-19 09:14:46,930 - INFO - [[-0.73404997 -1.06974441 -0.98650971 ... -0.87049908  0.9863935
+  -1.37968385]
+ [ 0.72891833  0.29150188 -1.45081204 ... -0.87049908  0.9863935
+  -0.75101789]
+ [-0.17178179 -1.06974441  0.10940672 ...  1.15288871 -1.35828811
+   1.13497999]
+ ...
+ [-2.16682286 -1.06974441  0.35844844 ... -0.87049908  0.9863935
+  -0.75101789]
+ [-2.16682286 -1.06974441 -1.41964686 ... -0.87049908  0.9863935
+  -0.75101789]
+ [ 1.31797448  2.97252034  1.7387953  ...  1.15288871  0.9863935
+   0.50631403]]
+2025-09-19 09:14:46,930 - INFO - ============Finalied Model Logistic Regression===============
+2025-09-19 09:14:47,192 - INFO - Model Test Accuracy : 0.9202666666666667
+2025-09-19 09:14:47,198 - INFO - Confusion Matrix : [[   14  1942]
+ [  450 27594]]
+2025-09-19 09:14:47,224 - INFO - Classification Report :               precision    recall  f1-score   support
+
+           0       0.03      0.01      0.01      1956
+           1       0.93      0.98      0.96     28044
+
+    accuracy                           0.92     30000
+   macro avg       0.48      0.50      0.49     30000
+weighted avg       0.88      0.92      0.90     30000
+
+2025-09-19 09:14:47,224 - INFO - =====Model Saving======
